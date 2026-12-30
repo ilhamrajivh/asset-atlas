@@ -1,0 +1,8 @@
+kode aset,barcode,nama aset,kategori,lokasi,ruangan,penanggung jawab,tanggal perolehan,harga perolehan,nilai residu,masa manfaat,status,kondisi
+IT-90001,899900000001,Lenovo ThinkPad T14,Laptops & Computers,Jakarta HQ,Finance Room,Rani Wijaya,01/12/2026,Rp14.500.000,Rp725.000,48,active,good
+FN-90002,899900000002,Indachi Ergonomic Chair,Office Furniture,Bandung Branch,Operations Floor,Bima Pratama,2026-11-15,"2,750,000",0,96,active,good
+IT-90001,899900000003,Duplicate Laptop Row,Laptops & Computers,Jakarta HQ,Finance Room,Rani Wijaya,02/12/2026,Rp14.500.000,0,48,active,good
+AV-90004,899900000004,Epson Projector EB-X51,Audio Visual,Surabaya Branch,Meeting Room A,Sari Kusuma,20-10-2026,6850000,342500,60,active,fair
+XX-90005,899900000005,Broken Cost Row,Office Furniture,Medan Branch,Reception,,15/10/2026,not-a-price,0,96,active,good
+,899900000006,Missing Code Row,Office Furniture,Medan Branch,Reception,,15/10/2026,1000000,0,96,active,good
+WH-90007,899900000007,Zebra Barcode Printer ZT230,Warehouse Equipment,Makassar Hub,Warehouse Bay 1,Umar Hakim,05/09/2026,Rp9.850.000,Rp492.500,96,active,good

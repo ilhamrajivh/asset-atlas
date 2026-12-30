@@ -1,0 +1,1 @@
+{"name":"assetatlas","version":"1.0.0","private":true,"license":"MIT","description":"Asset Atlas - Fixed Asset Register, Depreciation & Audit console for asset data entry, straight-line depreciation and barcode physical audit","engines":{"node":">=22.5"},"scripts":{"start":"node src/server.js","test":"node test/test.js"}}
